@@ -45,4 +45,5 @@
 
 
 
-Suite: ajouter le niveau dans la requete. récupérer le choix selectionné (bouton submit) et afficher la bonne réponse
+Suite: ajouter le niveau dans la requete.
+Ajouter bouton "question suivante"
