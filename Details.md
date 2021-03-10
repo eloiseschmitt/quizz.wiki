@@ -41,6 +41,7 @@
 
 * Api doc: https://www.kiwime.com/oqdb/pdf/openquizzdb_api.pdf 
 * clé Api: CW369ZE3QZ
+* Détail ultra relou, l'api n'accepte qu'un appel / minute !
 * Compliqué les tests unitaires pour vuejs3
 
 
