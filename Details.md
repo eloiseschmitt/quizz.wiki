@@ -44,6 +44,7 @@
 * clé Api: CW369ZE3QZ
 * Détail ultra relou, l'api n'accepte qu'un appel / minute !
 * Compliqué les tests unitaires pour vuejs3
+* https://www.vuemastery.com/courses/vue-3-essentials/lifecycle-hooks/ 
 
 
 
