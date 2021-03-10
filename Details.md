@@ -46,6 +46,7 @@
 
 
 
-Suite: ajouter le niveau dans la requete.
-Ajouter bouton "question suivante".
-gérer l'ui tout claqué au sol là
+Suite:
+* Ajouter bouton "question suivante".
+* gérer l'ui tout claqué au sol là
+* Ajouter un minuteur pour rendre cliquable les options et le bouton suivant que toutes les minutes
