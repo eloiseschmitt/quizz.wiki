@@ -34,6 +34,7 @@
 * form réponse + bouton valider
 * affichage réponse + lien
 * bouton suivant
+* timer (1 appel / minute)
 
 
 
