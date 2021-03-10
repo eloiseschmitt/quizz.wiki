@@ -46,4 +46,5 @@
 
 
 Suite: ajouter le niveau dans la requete.
-Ajouter bouton "question suivante"
+Ajouter bouton "question suivante".
+gérer l'ui tout claqué au sol là
