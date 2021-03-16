@@ -52,3 +52,4 @@ Suite:
 * Ajouter bouton "question suivante".
 * gérer l'ui tout claqué au sol là
 * Ajouter un minuteur pour rendre cliquable les options et le bouton suivant que toutes les minutes
+* Afficher le select de réponse après les avoir "mélangé"
